@@ -1,6 +1,7 @@
 <?php
 
 use MediaWiki\Hook\ParserFirstCallInitHook;
+use MediaWiki\Html\Html;
 
 const SCRATCHSIG_USERNAME_NOT_FOUND = '@SCRATCHSIG_USERNAME_NOT_FOUND';
 const SCRATCHSIG_API_FAILURE = '@SCRATCHSIG_API_FAILURE';
